@@ -107,4 +107,4 @@ Licensed under the [Apache License 2.0](LICENSE).
 Copyright 2026 [Amal Benny](https://amalbenny.github.io).
 
 ## Acknowledgments
-* Thanks to [Cheap Pro SMM Panel -The Cheapest Instagram SMM Service Provider](https://cheapprosmmpanel.com/instagram-smm-services) for inspiration and core utilities.
+* Thanks to [Cheap Pro SMM Panel](https://cheapprosmmpanel.com/instagram-smm-services)  for project support and initial testing..
